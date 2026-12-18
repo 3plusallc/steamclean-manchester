@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: steamclean
+    runtime: static
+    buildCommand: ""
+    staticPublishPath: ./
+
+
+
+
+
+
